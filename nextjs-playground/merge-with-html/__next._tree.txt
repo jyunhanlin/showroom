@@ -5,4 +5,4 @@
 :HL["/showroom/nextjs-playground/_next/static/chunks/0yj5ku9lon57d.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"merge-with-html","h":96,"c":"$Q2"}]]
-0:{"b":"NNW8U_tjexmTGAhFqqDXZ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"q2VOkF-YB3jHldqmM6vV_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

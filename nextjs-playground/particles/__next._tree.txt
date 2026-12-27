@@ -4,4 +4,4 @@
 :HL["/showroom/nextjs-playground/_next/static/media/ee6db54b00f87578-s.p.0x---2jmbr3lv.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"particles","h":96,"c":"$Q2"}]]
-0:{"b":"NNW8U_tjexmTGAhFqqDXZ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"q2VOkF-YB3jHldqmM6vV_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
