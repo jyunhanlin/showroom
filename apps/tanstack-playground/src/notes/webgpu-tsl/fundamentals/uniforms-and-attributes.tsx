@@ -32,7 +32,7 @@ const colors = uniformArray<'color'>([
 ]);
 // floor() and toInt() are optional — element() converts its argument to int, which
 // floors it at the same time. Spelling it out costs nothing and reads better.
-const bandIndex = pattern.mul(colors.array.length).floor().toInt();
+const bandIndex = pattern.mul(colors.array!.length).floor().toInt();
 
 // ── Path 2: attribute — one value per vertex ────────────────────────────────
 // PlaneGeometry is indexed, so its vertex count is (segments + 1)^2. The buffer has
